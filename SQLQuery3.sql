@@ -1,0 +1,7 @@
+
+INSERT INTO students
+(Reg_no, First_Name,Last_Name,Gender)
+VALUES
+('U2001','JENIPHER','ORISHABA','FEMALE'),
+('U2002','JENIPH','ORISHABE','MALE'),
+('U2003','JENI','ORISHABI','FEMALE');

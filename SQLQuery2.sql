@@ -1,0 +1,6 @@
+CREATE TABLE student (
+Reg_no VARCHAR(11) PRIMARY KEY,
+First_Name VARCHAR (30),
+Last_Name VARCHAR(20),
+Gender VARCHAR(10),
+);

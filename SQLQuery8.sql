@@ -1,0 +1,2 @@
+ALTER TABLE student
+ADD Course VARCHAR(50);
